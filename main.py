@@ -1,0 +1,1 @@
+print("AI Voice Assistant project started successfully!")
